@@ -1,0 +1,6 @@
+model: trigram
+smoothing: add_k
+k: 0.5
+decoder: viterbi
+language_aware: true
+normalize_noise: true

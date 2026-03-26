@@ -1,0 +1,8 @@
+model: bigram
+smoothing: add_k
+k: 1.0
+decoder: viterbi
+language_aware: true
+normalize_noise: true
+grid_search: true
+

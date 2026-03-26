@@ -1,0 +1,7 @@
+model: bigram
+smoothing: laplace
+k: 1.0
+decoder: viterbi
+language_aware: true
+normalize_noise: true
+
